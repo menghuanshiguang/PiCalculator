@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="digit_presets">
+        <item>100 位</item>
+        <item>1,000 位</item>
+        <item>10,000 位</item>
+        <item>50,000 位</item>
+    </string-array>
+</resources>

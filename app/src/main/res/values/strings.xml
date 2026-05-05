@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pi Calculator</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+    <string name="progress_initial">Digits: 0 / 0</string>
+    <string name="progress_format">Digits: %1$s / %2$s</string>
+    <string name="time_initial">00:00.000</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_running">Computing…</string>
+    <string name="status_complete">Complete — %1$s</string>
+    <string name="status_stopped">Stopped at %1$s digits</string>
+    <string name="theme_toggle">Toggle theme</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="digit_presets">
+        <item>100 digits</item>
+        <item>1,000 digits</item>
+        <item>10,000 digits</item>
+        <item>50,000 digits</item>
+    </string-array>
+    <integer-array name="digit_preset_values">
+        <item>100</item>
+        <item>1000</item>
+        <item>10000</item>
+        <item>50000</item>
+    </integer-array>
+</resources>
